@@ -51,3 +51,5 @@ In this paper, the proponents developed a tool that will recognize speech of eac
 
 **Step 15:** User Comment: "After recognition, the predicted speech will be displayed here"
 ![](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps_files/mhtF465(1).tmp)
+
+For more details: [https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps.html](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps.html)
