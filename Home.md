@@ -11,4 +11,4 @@ In this paper, the proponents developed a tool that will recognize speech of eac
 ![](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps_files/mhtF0F0(1).tmp)
 
 **Step 2:** User Comment: "Paste here the speech signal recorder form matlab "
-![](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps_files/mhtF0F0.tmp)
+![](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps_files/mhtF150(1).tmp)
