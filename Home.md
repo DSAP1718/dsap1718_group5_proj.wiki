@@ -8,3 +8,4 @@ In this paper, the proponents developed a tool that will recognize speech of eac
 **Steps**
 
 **Step 1:** User left click on "MFCC.xlsm (pane)" in "MFCC.xlsm - Excel"
+![](https://github.com/DSAP1718/dsap1718_group5_proj/blob/master/Others/Recorded%20Steps_files/mhtF0F0(1).tmp)
